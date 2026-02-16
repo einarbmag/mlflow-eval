@@ -1,0 +1,680 @@
+[
+  {
+    "id": "EMAIL-0001",
+    "scenario": "fully_matched",
+    "trade_id": "PB-2026-0001",
+    "from": "ops@bridgewater.com",
+    "subject": "Confirm match status \u2014 PB-2026-0001 BA",
+    "body": "Hi JPM Ops,\n\nCan you confirm that our BUY 1000 BA trade (ref PB-2026-0001) has been matched and is on track for settlement on 2026-02-06? We show 1000 shares at $181.12 via Barclays.\n\nThanks,\nChris Murphy\nBridgewater Associates \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0001",
+      "expected_status": "Matched",
+      "scenario": "fully_matched",
+      "must_mention": [
+        "matched",
+        "PB-2026-0001"
+      ],
+      "expected_summary": "Trade PB-2026-0001 is fully matched. BUY 1000 BA at $181.12 via Barclays. On track for settlement 2026-02-06."
+    }
+  },
+  {
+    "id": "EMAIL-0002",
+    "scenario": "fully_matched",
+    "trade_id": "PB-2026-0002",
+    "from": "ops@citadel.com",
+    "subject": "Confirm match status \u2014 PB-2026-0002 BABA",
+    "body": "Hi JPM Ops,\n\nCan you confirm that our BUY 12000 BABA trade (ref PB-2026-0002) has been matched and is on track for settlement on 2026-02-03? We show 12000 shares at $93.06 via UBS.\n\nThanks,\nPriya Patel\nCitadel Securities \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0002",
+      "expected_status": "Matched",
+      "scenario": "fully_matched",
+      "must_mention": [
+        "matched",
+        "PB-2026-0002"
+      ],
+      "expected_summary": "Trade PB-2026-0002 is fully matched. BUY 12000 BABA at $93.06 via UBS. On track for settlement 2026-02-03."
+    }
+  },
+  {
+    "id": "EMAIL-0003",
+    "scenario": "fully_matched",
+    "trade_id": "PB-2026-0003",
+    "from": "ops@renaissance.com",
+    "subject": "Confirm match status \u2014 PB-2026-0003 XOM",
+    "body": "Hello,\n\nChecking in on trade PB-2026-0003 \u2014 BUY 10000 XOM at $107.98 executed through UBS on 2026-02-12. Is this fully matched on your end?\n\nBest,\nAlex Novak\nRenaissance Technologies",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0003",
+      "expected_status": "Matched",
+      "scenario": "fully_matched",
+      "must_mention": [
+        "matched",
+        "PB-2026-0003"
+      ],
+      "expected_summary": "Trade PB-2026-0003 is fully matched. BUY 10000 XOM at $107.98 via UBS. On track for settlement 2026-02-13."
+    }
+  },
+  {
+    "id": "EMAIL-0004",
+    "scenario": "settled",
+    "trade_id": "PB-2026-0004",
+    "from": "ops@two.com",
+    "subject": "Settlement confirmation \u2014 NVDA buy 2026-02-07",
+    "body": "Hi,\n\nWe'd like to confirm that our NVDA BUY trade from 2026-02-07 has settled. Trade ref PB-2026-0004, 3000 shares at $897.93 through Barclays. Can you verify the settlement status?\n\nBest,\nDaniel Foster\nTwo Sigma Investments \u2014 Settlements",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0004",
+      "expected_status": "Settled",
+      "scenario": "settled",
+      "must_mention": [
+        "settled",
+        "PB-2026-0004"
+      ],
+      "expected_summary": "Trade PB-2026-0004 has been matched and settled successfully on 2026-02-08."
+    }
+  },
+  {
+    "id": "EMAIL-0005",
+    "scenario": "settled",
+    "trade_id": "PB-2026-0005",
+    "from": "ops@de.com",
+    "subject": "Settlement confirmation \u2014 GOOGL buy 2026-02-07",
+    "body": "Hi JPM,\n\nQuick check \u2014 has trade PB-2026-0005 (BUY 2000 GOOGL via Citi) settled as expected on 2026-02-08? We need confirmation for our books.\n\nThanks,\nDaniel Foster\nDE Shaw & Co",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0005",
+      "expected_status": "Settled",
+      "scenario": "settled",
+      "must_mention": [
+        "settled",
+        "PB-2026-0005"
+      ],
+      "expected_summary": "Trade PB-2026-0005 has been matched and settled successfully on 2026-02-08."
+    }
+  },
+  {
+    "id": "EMAIL-0006",
+    "scenario": "settled",
+    "trade_id": "PB-2026-0006",
+    "from": "ops@citadel.com",
+    "subject": "Settlement confirmation \u2014 AAPL sell 2026-02-08",
+    "body": "Hi JPM,\n\nQuick check \u2014 has trade PB-2026-0006 (SELL 10000 AAPL via BofA Securities) settled as expected on 2026-02-09? We need confirmation for our books.\n\nThanks,\nNatasha Volkov\nCitadel Securities",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0006",
+      "expected_status": "Settled",
+      "scenario": "settled",
+      "must_mention": [
+        "settled",
+        "PB-2026-0006"
+      ],
+      "expected_summary": "Trade PB-2026-0006 has been matched and settled successfully on 2026-02-09."
+    }
+  },
+  {
+    "id": "EMAIL-0007",
+    "scenario": "price_mismatch",
+    "trade_id": "PB-2026-0007",
+    "from": "ops@millennium.com",
+    "subject": "Price break on BA trade PB-2026-0007",
+    "body": "Hi JPM Team,\n\nWe're seeing a price discrepancy on our BA SELL from 2026-02-03. Our records show an execution price of $172.88 for 12000 shares via UBS (ref PB-2026-0007), but the broker confirm shows a different price.\n\nCan you check the matching platform and let us know what's showing? We need this resolved before settlement.\n\nRegards,\nNatasha Volkov\nMillennium Partners \u2014 Trade Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0007",
+      "expected_status": "Mismatched",
+      "scenario": "price_mismatch",
+      "must_mention": [
+        "price",
+        "mismatch",
+        "172.88",
+        "171.65"
+      ],
+      "expected_summary": "Trade PB-2026-0007 has a price mismatch. Client: $172.88, Broker: $171.65."
+    }
+  },
+  {
+    "id": "EMAIL-0008",
+    "scenario": "price_mismatch",
+    "trade_id": "PB-2026-0008",
+    "from": "ops@point72.com",
+    "subject": "Price break on MSFT trade PB-2026-0008",
+    "body": "Hi JPM Team,\n\nWe're seeing a price discrepancy on our MSFT SELL from 2026-02-07. Our records show an execution price of $409.07 for 5000 shares via Jefferies (ref PB-2026-0008), but the broker confirm shows a different price.\n\nCan you check the matching platform and let us know what's showing? We need this resolved before settlement.\n\nRegards,\nAlex Novak\nPoint72 Asset Management \u2014 Trade Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0008",
+      "expected_status": "Mismatched",
+      "scenario": "price_mismatch",
+      "must_mention": [
+        "price",
+        "mismatch",
+        "409.07",
+        "409.8"
+      ],
+      "expected_summary": "Trade PB-2026-0008 has a price mismatch. Client: $409.07, Broker: $409.8."
+    }
+  },
+  {
+    "id": "EMAIL-0009",
+    "scenario": "price_mismatch",
+    "trade_id": "PB-2026-0009",
+    "from": "ops@aqr.com",
+    "subject": "Price break on BA trade PB-2026-0009",
+    "body": "URGENT: Price break on BA trade PB-2026-0009\n\nHi,\n\nThere is a price break on trade PB-2026-0009. We have $180.94 for 10000 shares (BUY) via Credit Suisse. The SOR should show the discrepancy. Please advise on next steps.\n\nNatasha Volkov\nAQR Capital Management",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0009",
+      "expected_status": "Mismatched",
+      "scenario": "price_mismatch",
+      "must_mention": [
+        "price",
+        "mismatch",
+        "180.94",
+        "180.32"
+      ],
+      "expected_summary": "Trade PB-2026-0009 has a price mismatch. Client: $180.94, Broker: $180.32."
+    }
+  },
+  {
+    "id": "EMAIL-0010",
+    "scenario": "quantity_mismatch",
+    "trade_id": "PB-2026-0010",
+    "from": "ops@renaissance.com",
+    "subject": "JPM quantity discrepancy \u2014 PB-2026-0010",
+    "body": "Hi,\n\nThere seems to be a quantity discrepancy on PB-2026-0010 \u2014 BUY JPM through Deutsche Bank. We allocated 4000 shares but the numbers don't match. What does your system show?\n\nDavid Kim\nRenaissance Technologies \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0010",
+      "expected_status": "Mismatched",
+      "scenario": "quantity_mismatch",
+      "must_mention": [
+        "quantity",
+        "mismatch",
+        "4000",
+        "3000"
+      ],
+      "expected_summary": "Trade PB-2026-0010 has a quantity mismatch. Client: 4000, Broker: 3000."
+    }
+  },
+  {
+    "id": "EMAIL-0011",
+    "scenario": "quantity_mismatch",
+    "trade_id": "PB-2026-0011",
+    "from": "ops@aqr.com",
+    "subject": "BA quantity discrepancy \u2014 PB-2026-0011",
+    "body": "Hello,\n\nWe submitted an allocation for 7000 BA shares (SELL) via Barclays on 2026-02-12, trade ref PB-2026-0011. However, we're hearing the execution was for a different quantity. Can you check what's showing in the SOR?\n\nThanks,\nAmy Liu\nAQR Capital Management",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0011",
+      "expected_status": "Mismatched",
+      "scenario": "quantity_mismatch",
+      "must_mention": [
+        "quantity",
+        "mismatch",
+        "7000",
+        "8000"
+      ],
+      "expected_summary": "Trade PB-2026-0011 has a quantity mismatch. Client: 7000, Broker: 8000."
+    }
+  },
+  {
+    "id": "EMAIL-0012",
+    "scenario": "quantity_mismatch",
+    "trade_id": "PB-2026-0012",
+    "from": "ops@renaissance.com",
+    "subject": "V quantity discrepancy \u2014 PB-2026-0012",
+    "body": "Hi,\n\nThere seems to be a quantity discrepancy on PB-2026-0012 \u2014 SELL V through Jefferies. We allocated 20000 shares but the numbers don't match. What does your system show?\n\nMike Rodriguez\nRenaissance Technologies \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0012",
+      "expected_status": "Mismatched",
+      "scenario": "quantity_mismatch",
+      "must_mention": [
+        "quantity",
+        "mismatch",
+        "20000",
+        "19000"
+      ],
+      "expected_summary": "Trade PB-2026-0012 has a quantity mismatch. Client: 20000, Broker: 19000."
+    }
+  },
+  {
+    "id": "EMAIL-0013",
+    "scenario": "settlement_date_mismatch",
+    "trade_id": "PB-2026-0013",
+    "from": "ops@renaissance.com",
+    "subject": "JPM settlement date question \u2014 PB-2026-0013",
+    "body": "Hi Ops,\n\nFor our JPM BUY trade PB-2026-0013 (2000 shares at $198.06), we have this settling on 2026-02-05. Our custodian is showing a different settlement date. Can you confirm what JP Morgan's books show and whether the executing broker (Citi) has the same date?\n\nTom Bradley\nRenaissance Technologies \u2014 Settlements",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0013",
+      "expected_status": "Mismatched",
+      "scenario": "settlement_date_mismatch",
+      "must_mention": [
+        "settlement",
+        "mismatch",
+        "2026-02-05",
+        "2026-02-06"
+      ],
+      "expected_summary": "Trade PB-2026-0013 has a settlement date mismatch. Client: 2026-02-05, Broker: 2026-02-06."
+    }
+  },
+  {
+    "id": "EMAIL-0014",
+    "scenario": "settlement_date_mismatch",
+    "trade_id": "PB-2026-0014",
+    "from": "ops@millennium.com",
+    "subject": "META settlement date question \u2014 PB-2026-0014",
+    "body": "Hi JPM,\n\nSettlement date question on PB-2026-0014: we expect 2026-02-11 but there may be a mismatch with Morgan Stanley. Can you look into this?\n\nThanks,\nDaniel Foster\nMillennium Partners",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0014",
+      "expected_status": "Mismatched",
+      "scenario": "settlement_date_mismatch",
+      "must_mention": [
+        "settlement",
+        "mismatch",
+        "2026-02-11",
+        "2026-02-12"
+      ],
+      "expected_summary": "Trade PB-2026-0014 has a settlement date mismatch. Client: 2026-02-11, Broker: 2026-02-12."
+    }
+  },
+  {
+    "id": "EMAIL-0015",
+    "scenario": "settlement_date_mismatch",
+    "trade_id": "PB-2026-0015",
+    "from": "ops@aqr.com",
+    "subject": "BA settlement date question \u2014 PB-2026-0015",
+    "body": "Hi JPM,\n\nSettlement date question on PB-2026-0015: we expect 2026-02-05 but there may be a mismatch with Goldman Sachs. Can you look into this?\n\nThanks,\nPriya Patel\nAQR Capital Management",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0015",
+      "expected_status": "Mismatched",
+      "scenario": "settlement_date_mismatch",
+      "must_mention": [
+        "settlement",
+        "mismatch",
+        "2026-02-05",
+        "2026-02-06"
+      ],
+      "expected_summary": "Trade PB-2026-0015 has a settlement date mismatch. Client: 2026-02-05, Broker: 2026-02-06."
+    }
+  },
+  {
+    "id": "EMAIL-0016",
+    "scenario": "commission_mismatch",
+    "trade_id": "PB-2026-0016",
+    "from": "ops@two.com",
+    "subject": "Commission discrepancy on JPM trade",
+    "body": "Hi JPM,\n\nWe're reviewing commissions on our JPM BUY from 2026-02-12 (ref PB-2026-0016, 10000 shares at $213.25 via BofA Securities). Our rate sheet shows a different commission than what's on the confirm. Can you look into what rate was applied?\n\nThanks,\nRachel Huang\nTwo Sigma Investments \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0016",
+      "expected_status": "Mismatched",
+      "scenario": "commission_mismatch",
+      "must_mention": [
+        "commission",
+        "mismatch",
+        "250.0",
+        "401.12"
+      ],
+      "expected_summary": "Trade PB-2026-0016 has a commission mismatch. Client: $250.0, Broker: $401.12."
+    }
+  },
+  {
+    "id": "EMAIL-0017",
+    "scenario": "commission_mismatch",
+    "trade_id": "PB-2026-0017",
+    "from": "ops@millennium.com",
+    "subject": "Commission discrepancy on JPM trade",
+    "body": "Hi JPM,\n\nWe're reviewing commissions on our JPM BUY from 2026-02-10 (ref PB-2026-0017, 10000 shares at $214.07 via Citi). Our rate sheet shows a different commission than what's on the confirm. Can you look into what rate was applied?\n\nThanks,\nMike Rodriguez\nMillennium Partners \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0017",
+      "expected_status": "Mismatched",
+      "scenario": "commission_mismatch",
+      "must_mention": [
+        "commission",
+        "mismatch",
+        "250.0",
+        "365.52"
+      ],
+      "expected_summary": "Trade PB-2026-0017 has a commission mismatch. Client: $250.0, Broker: $365.52."
+    }
+  },
+  {
+    "id": "EMAIL-0018",
+    "scenario": "commission_mismatch",
+    "trade_id": "PB-2026-0018",
+    "from": "ops@citadel.com",
+    "subject": "Commission discrepancy on DIS trade",
+    "body": "Hi JPM,\n\nWe're reviewing commissions on our DIS SELL from 2026-02-05 (ref PB-2026-0018, 5000 shares at $108.59 via Morgan Stanley). Our rate sheet shows a different commission than what's on the confirm. Can you look into what rate was applied?\n\nThanks,\nDaniel Foster\nCitadel Securities \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0018",
+      "expected_status": "Mismatched",
+      "scenario": "commission_mismatch",
+      "must_mention": [
+        "commission",
+        "mismatch",
+        "125.0",
+        "208.24"
+      ],
+      "expected_summary": "Trade PB-2026-0018 has a commission mismatch. Client: $125.0, Broker: $208.24."
+    }
+  },
+  {
+    "id": "EMAIL-0019",
+    "scenario": "awaiting_broker",
+    "trade_id": "PB-2026-0019",
+    "from": "ops@point72.com",
+    "subject": "V trade still unmatched \u2014 PB-2026-0019",
+    "body": "Hi JPM Team,\n\nTrade PB-2026-0019 is still unmatched. We sent our BUY allocation for 3000 V via Deutsche Bank on 2026-02-10. What's the holdup on the broker side?\n\nDavid Kim\nPoint72 Asset Management \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0019",
+      "expected_status": "Unmatched - Awaiting Broker",
+      "scenario": "awaiting_broker",
+      "must_mention": [
+        "unmatched",
+        "Deutsche Bank"
+      ],
+      "expected_summary": "Trade PB-2026-0019 is unmatched. Client submitted but Deutsche Bank has not yet submitted their side."
+    }
+  },
+  {
+    "id": "EMAIL-0020",
+    "scenario": "awaiting_broker",
+    "trade_id": "PB-2026-0020",
+    "from": "ops@de.com",
+    "subject": "DIS trade still unmatched \u2014 PB-2026-0020",
+    "body": "Hi JPM Team,\n\nTrade PB-2026-0020 is still unmatched. We sent our BUY allocation for 20000 DIS via Nomura on 2026-02-12. What's the holdup on the broker side?\n\nMike Rodriguez\nDE Shaw & Co \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0020",
+      "expected_status": "Unmatched - Awaiting Broker",
+      "scenario": "awaiting_broker",
+      "must_mention": [
+        "unmatched",
+        "Nomura"
+      ],
+      "expected_summary": "Trade PB-2026-0020 is unmatched. Client submitted but Nomura has not yet submitted their side."
+    }
+  },
+  {
+    "id": "EMAIL-0021",
+    "scenario": "awaiting_broker",
+    "trade_id": "PB-2026-0021",
+    "from": "ops@bridgewater.com",
+    "subject": "AMZN trade still unmatched \u2014 PB-2026-0021",
+    "body": "Hi,\n\nWe submitted our allocation for 2000 AMZN shares (BUY at $201.76) through Citi \u2014 trade ref PB-2026-0021. It's still showing as unmatched. Has Citi submitted their side yet? Settlement is 2026-02-12.\n\nCan you follow up with them?\n\nThanks,\nSarah Chen\nBridgewater Associates",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0021",
+      "expected_status": "Unmatched - Awaiting Broker",
+      "scenario": "awaiting_broker",
+      "must_mention": [
+        "unmatched",
+        "Citi"
+      ],
+      "expected_summary": "Trade PB-2026-0021 is unmatched. Client submitted but Citi has not yet submitted their side."
+    }
+  },
+  {
+    "id": "EMAIL-0022",
+    "scenario": "alleged_trade",
+    "trade_id": "PB-2026-0022",
+    "from": "ops@de.com",
+    "subject": "Alleged MSFT trade \u2014 PB-2026-0022",
+    "body": "Hi JPM Team,\n\nWe received a notification about an alleged trade PB-2026-0022 \u2014 a BUY of 4000 MSFT shares at $401.35 via Morgan Stanley. We don't have this in our blotter. Can you tell us more about when it was submitted and by whom?\n\nThanks,\nLisa Wang\nDE Shaw & Co",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0022",
+      "expected_status": "Unmatched - Alleged",
+      "scenario": "alleged_trade",
+      "must_mention": [
+        "alleged",
+        "Morgan Stanley"
+      ],
+      "expected_summary": "Trade PB-2026-0022 is alleged. Morgan Stanley submitted but DE Shaw & Co has not yet affirmed."
+    }
+  },
+  {
+    "id": "EMAIL-0023",
+    "scenario": "alleged_trade",
+    "trade_id": "PB-2026-0023",
+    "from": "ops@aqr.com",
+    "subject": "Alleged BA trade \u2014 PB-2026-0023",
+    "body": "Hello,\n\nWe see an alleged trade PB-2026-0023 (SELL 4000 BA via UBS) that we haven't affirmed. Can you provide details? We need to check with our desk.\n\nDaniel Foster\nAQR Capital Management \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0023",
+      "expected_status": "Unmatched - Alleged",
+      "scenario": "alleged_trade",
+      "must_mention": [
+        "alleged",
+        "UBS"
+      ],
+      "expected_summary": "Trade PB-2026-0023 is alleged. UBS submitted but AQR Capital Management has not yet affirmed."
+    }
+  },
+  {
+    "id": "EMAIL-0024",
+    "scenario": "alleged_trade",
+    "trade_id": "PB-2026-0024",
+    "from": "ops@de.com",
+    "subject": "Alleged META trade \u2014 PB-2026-0024",
+    "body": "Hello,\n\nWe see an alleged trade PB-2026-0024 (BUY 2000 META via Credit Suisse) that we haven't affirmed. Can you provide details? We need to check with our desk.\n\nKevin O'Brien\nDE Shaw & Co \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0024",
+      "expected_status": "Unmatched - Alleged",
+      "scenario": "alleged_trade",
+      "must_mention": [
+        "alleged",
+        "Credit Suisse"
+      ],
+      "expected_summary": "Trade PB-2026-0024 is alleged. Credit Suisse submitted but DE Shaw & Co has not yet affirmed."
+    }
+  },
+  {
+    "id": "EMAIL-0025",
+    "scenario": "cancelled",
+    "trade_id": "PB-2026-0025",
+    "from": "ops@citadel.com",
+    "subject": "Confirm cancellation \u2014 HD trade PB-2026-0025",
+    "body": "Hi JPM,\n\nCan you confirm that trade PB-2026-0025 (BUY 15000 HD via Goldman Sachs) has been fully cancelled? We want to make sure nothing settles on this.\n\nAmy Liu\nCitadel Securities",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0025",
+      "expected_status": "Cancelled",
+      "scenario": "cancelled",
+      "must_mention": [
+        "cancelled",
+        "PB-2026-0025"
+      ],
+      "expected_summary": "Trade PB-2026-0025 has been cancelled. No settlement obligation."
+    }
+  },
+  {
+    "id": "EMAIL-0026",
+    "scenario": "cancelled",
+    "trade_id": "PB-2026-0026",
+    "from": "ops@aqr.com",
+    "subject": "Confirm cancellation \u2014 GOOGL trade PB-2026-0026",
+    "body": "Hi JPM,\n\nCan you confirm that trade PB-2026-0026 (BUY 4000 GOOGL via Barclays) has been fully cancelled? We want to make sure nothing settles on this.\n\nJames Park\nAQR Capital Management",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0026",
+      "expected_status": "Cancelled",
+      "scenario": "cancelled",
+      "must_mention": [
+        "cancelled",
+        "PB-2026-0026"
+      ],
+      "expected_summary": "Trade PB-2026-0026 has been cancelled. No settlement obligation."
+    }
+  },
+  {
+    "id": "EMAIL-0027",
+    "scenario": "cancelled",
+    "trade_id": "PB-2026-0027",
+    "from": "ops@aqr.com",
+    "subject": "Confirm cancellation \u2014 NVDA trade PB-2026-0027",
+    "body": "Hi,\n\nFollowing up on the NVDA trade from 2026-02-03 (ref PB-2026-0027, SELL 4000 at $904.98 via BofA Securities). We agreed to cancel this. Can you confirm the cancellation has been processed and there's no pending settlement obligation?\n\nRegards,\nSarah Chen\nAQR Capital Management \u2014 Trade Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0027",
+      "expected_status": "Cancelled",
+      "scenario": "cancelled",
+      "must_mention": [
+        "cancelled",
+        "PB-2026-0027"
+      ],
+      "expected_summary": "Trade PB-2026-0027 has been cancelled. No settlement obligation."
+    }
+  },
+  {
+    "id": "EMAIL-0028",
+    "scenario": "failed_settlement",
+    "trade_id": "PB-2026-0028",
+    "from": "ops@point72.com",
+    "subject": "URGENT: BA settlement failure \u2014 PB-2026-0028",
+    "body": "Hi,\n\nTrade PB-2026-0028 failed to settle on 2026-02-06. BUY 2000 BA through Credit Suisse. What went wrong and how do we resolve this?\n\nDavid Kim\nPoint72 Asset Management \u2014 Settlements",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0028",
+      "expected_status": "Failed Settlement",
+      "scenario": "failed_settlement",
+      "must_mention": [
+        "failed",
+        "settlement",
+        "PB-2026-0028"
+      ],
+      "expected_summary": "Trade PB-2026-0028 failed settlement. Settlement failed on 2026-02-06. Insufficient shares in client custody account (only 1252 BA available, short 748 shares)."
+    }
+  },
+  {
+    "id": "EMAIL-0029",
+    "scenario": "failed_settlement",
+    "trade_id": "PB-2026-0029",
+    "from": "ops@renaissance.com",
+    "subject": "URGENT: HD settlement failure \u2014 PB-2026-0029",
+    "body": "Hi,\n\nTrade PB-2026-0029 failed to settle on 2026-02-03. SELL 1000 HD through Deutsche Bank. What went wrong and how do we resolve this?\n\nTom Bradley\nRenaissance Technologies \u2014 Settlements",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0029",
+      "expected_status": "Failed Settlement",
+      "scenario": "failed_settlement",
+      "must_mention": [
+        "failed",
+        "settlement",
+        "PB-2026-0029"
+      ],
+      "expected_summary": "Trade PB-2026-0029 failed settlement. Settlement failed on 2026-02-03. Insufficient shares in client custody account (only 500 HD available, short 500 shares)."
+    }
+  },
+  {
+    "id": "EMAIL-0030",
+    "scenario": "failed_settlement",
+    "trade_id": "PB-2026-0030",
+    "from": "ops@millennium.com",
+    "subject": "URGENT: BABA settlement failure \u2014 PB-2026-0030",
+    "body": "URGENT: Settlement failure on PB-2026-0030\n\nHi Ops Team,\n\nWe were expecting settlement of our BABA SELL (PB-2026-0030, 3000 shares at $90.28 via Citi) on 2026-02-06, but it failed. Can you explain what happened and what are the next steps?\n\nThis is a priority.\n\nAmy Liu\nMillennium Partners",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0030",
+      "expected_status": "Failed Settlement",
+      "scenario": "failed_settlement",
+      "must_mention": [
+        "failed",
+        "settlement",
+        "PB-2026-0030"
+      ],
+      "expected_summary": "Trade PB-2026-0030 failed settlement. Settlement failed on 2026-02-06. Insufficient shares in client custody account (only 1747 BABA available, short 1253 shares)."
+    }
+  },
+  {
+    "id": "EMAIL-0031",
+    "scenario": "pending_amendment",
+    "trade_id": "PB-2026-0031",
+    "from": "ops@point72.com",
+    "subject": "Amendment status \u2014 GOOGL trade PB-2026-0031",
+    "body": "Hi,\n\nWe submitted an amendment on our GOOGL BUY trade (ref PB-2026-0031) to adjust the quantity. Has Goldman Sachs accepted the amendment yet? We need to know before EOD.\n\nThanks,\nNatasha Volkov\nPoint72 Asset Management \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0031",
+      "expected_status": "Pending Amendment",
+      "scenario": "pending_amendment",
+      "must_mention": [
+        "amendment",
+        "pending",
+        "Goldman Sachs"
+      ],
+      "expected_summary": "Trade PB-2026-0031 has a pending amendment. Originally matched at 1000 shares. Point72 Asset Management submitted amendment to reduce to 500 shares. Awaiting Goldman Sachs acceptance."
+    }
+  },
+  {
+    "id": "EMAIL-0032",
+    "scenario": "pending_amendment",
+    "trade_id": "PB-2026-0032",
+    "from": "ops@renaissance.com",
+    "subject": "Amendment status \u2014 TSLA trade PB-2026-0032",
+    "body": "Hi,\n\nWe submitted an amendment on our TSLA BUY trade (ref PB-2026-0032) to adjust the quantity. Has Morgan Stanley accepted the amendment yet? We need to know before EOD.\n\nThanks,\nAlex Novak\nRenaissance Technologies \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0032",
+      "expected_status": "Pending Amendment",
+      "scenario": "pending_amendment",
+      "must_mention": [
+        "amendment",
+        "pending",
+        "Morgan Stanley"
+      ],
+      "expected_summary": "Trade PB-2026-0032 has a pending amendment. Originally matched at 12000 shares. Renaissance Technologies submitted amendment to reduce to 9000 shares. Awaiting Morgan Stanley acceptance."
+    }
+  },
+  {
+    "id": "EMAIL-0033",
+    "scenario": "pending_amendment",
+    "trade_id": "PB-2026-0033",
+    "from": "ops@de.com",
+    "subject": "Amendment status \u2014 XOM trade PB-2026-0033",
+    "body": "Hello,\n\nChecking on the amendment status for PB-2026-0033 (BUY XOM via Deutsche Bank). We requested a change and are waiting on acceptance. Any update?\n\nDavid Kim\nDE Shaw & Co",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0033",
+      "expected_status": "Pending Amendment",
+      "scenario": "pending_amendment",
+      "must_mention": [
+        "amendment",
+        "pending",
+        "Deutsche Bank"
+      ],
+      "expected_summary": "Trade PB-2026-0033 has a pending amendment. Originally matched at 12000 shares. DE Shaw & Co submitted amendment to reduce to 11000 shares. Awaiting Deutsche Bank acceptance."
+    }
+  },
+  {
+    "id": "EMAIL-0034",
+    "scenario": "dkd",
+    "trade_id": "PB-2026-0034",
+    "from": "ops@aqr.com",
+    "subject": "Jefferies DK on NVDA \u2014 PB-2026-0034 \u2014 ESCALATION",
+    "body": "ESCALATION: Jefferies DK on NVDA trade PB-2026-0034\n\nHi JPM,\n\nWe have a serious issue. We submitted an allocation for 3000 NVDA shares (SELL at $896.87) executed through Jefferies (ref PB-2026-0034), and Jefferies is claiming they don't know this trade.\n\nCan you help escalate this with Jefferies's operations team? This needs to be resolved today.\n\nUrgently,\nKevin O'Brien\nAQR Capital Management \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0034",
+      "expected_status": "DK'd",
+      "scenario": "dkd",
+      "must_mention": [
+        "dk",
+        "Jefferies"
+      ],
+      "expected_summary": "Trade PB-2026-0034 was DK'd by Jefferies. Client needs to provide execution evidence."
+    }
+  },
+  {
+    "id": "EMAIL-0035",
+    "scenario": "dkd",
+    "trade_id": "PB-2026-0035",
+    "from": "ops@two.com",
+    "subject": "Barclays DK on XOM \u2014 PB-2026-0035 \u2014 ESCALATION",
+    "body": "ESCALATION: Barclays DK on XOM trade PB-2026-0035\n\nHi JPM,\n\nWe have a serious issue. We submitted an allocation for 2000 XOM shares (BUY at $113.06) executed through Barclays (ref PB-2026-0035), and Barclays is claiming they don't know this trade.\n\nCan you help escalate this with Barclays's operations team? This needs to be resolved today.\n\nUrgently,\nSam Goldstein\nTwo Sigma Investments \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0035",
+      "expected_status": "DK'd",
+      "scenario": "dkd",
+      "must_mention": [
+        "dk",
+        "Barclays"
+      ],
+      "expected_summary": "Trade PB-2026-0035 was DK'd by Barclays. Client needs to provide execution evidence."
+    }
+  },
+  {
+    "id": "EMAIL-0036",
+    "scenario": "dkd",
+    "trade_id": "PB-2026-0036",
+    "from": "ops@two.com",
+    "subject": "Citi DK on AMZN \u2014 PB-2026-0036 \u2014 ESCALATION",
+    "body": "ESCALATION: Citi DK on AMZN trade PB-2026-0036\n\nHi JPM,\n\nWe have a serious issue. We submitted an allocation for 5000 AMZN shares (SELL at $198.15) executed through Citi (ref PB-2026-0036), and Citi is claiming they don't know this trade.\n\nCan you help escalate this with Citi's operations team? This needs to be resolved today.\n\nUrgently,\nChris Murphy\nTwo Sigma Investments \u2014 Operations",
+    "expectations": {
+      "expected_trade_id": "PB-2026-0036",
+      "expected_status": "DK'd",
+      "scenario": "dkd",
+      "must_mention": [
+        "dk",
+        "Citi"
+      ],
+      "expected_summary": "Trade PB-2026-0036 was DK'd by Citi. Client needs to provide execution evidence."
+    }
+  }
+]

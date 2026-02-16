@@ -1,0 +1,12 @@
+[project]
+name = "mlflow-eval"
+version = "0.1.0"
+description = "Testing some mlflow eval features"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.2.10",
+    "langchain-openai>=1.1.9",
+    "mlflow[genai]==3.9.0",
+    "python-dotenv>=1.2.1",
+]
